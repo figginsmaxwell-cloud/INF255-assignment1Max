@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+main {
+    display: flex;
+    flex: 1;
+}
+.left, .middle, .right {
+    flex: 1 1 0;
+    min-width: 0;
+}
+.left, .right {
+    background-color: red;
+}
+.middle {
+    background-color: white;
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+footer {
+    background-color: lightblue;
+    text-align: center;
+    padding: 20px;
+}
